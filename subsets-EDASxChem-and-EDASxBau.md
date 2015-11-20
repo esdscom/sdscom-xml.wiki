@@ -7,5 +7,16 @@ Mit der neuen SDScomXML-Version 4.2 muss auch das Handbuch zu EDASxChem/Bau übe
 Bitte kommentieren Sie ggf. die untenstehenden Felder, ob diese mit aufgenommen werden sollten oder ob z. B. der Implementierungsaufwand Ihrer Ansicht nach unverhältnismäßig hoch ist. Sie können gerne auch weiter Felder vorschlagen und zur Diskussion stellen. Wenn nicht zwingend erforderlich, werden nur die Felder aufgenommen und somit für das jeweilige Unterformat vorgegeben, bei denen die meisten der implentierenden Firmen einen Sinn drin sehen.
 
 Legende:
-B: betrifft EDASxBau; C: betrifft EDASxChem; !: Aufnahme zwingend erforderlich;  
+% = entfällt; ! = Aufnahme zwingend erforderlich  
+
+
+Entfällt in Bau/Chem:
+---
+2.1.2 DpdDsdClassification
+---
+2.2.2 DpdDsdHazardLabelling
+---
+
+Alte Einstufung und Kennzeichnung nach der Richtlinie 67/548/EWG.
+
 
