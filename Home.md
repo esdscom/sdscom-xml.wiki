@@ -5,9 +5,12 @@ This is currently a collection of items that have no proper place in the schema 
 # When do changes become part of Version 4?
 
 Changes must be
+
 * either (downward) compatible with older releases of version 4,
 * or fix a bug (see labels on issues)
-to become part of version 4. Any other changes must become part of Version 5. Once development on version 4 stops or version 5 becomes the master version, any such changes must ecoome part of version 6, and so on.
+to become part of version 4. 
+
+Any other changes must become part of Version 5. Once development on version 4 stops or version 5 becomes the master version, any such changes must ecoome part of version 6, and so on.
 
 # Development goals of Version 5
 
