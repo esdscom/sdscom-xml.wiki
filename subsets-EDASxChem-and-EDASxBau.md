@@ -124,6 +124,8 @@ In Section: 14.1. UN number:
 
 Das Feld 14.2.1.	UnNoAdrRidAdn (int4, 0:1, UN number ADR, RID and ADN) ist bereits Bestandteil von EDASxChem und EDASxBau.
 
+---
+
 In Section: 14.2. UN proper shipping name:  
 14.3.2.	Imdg		0:1	  
 14.3.2.1	ProperShippingNameEnglishImdg	Phrase	0:1	  
@@ -133,6 +135,8 @@ In Section: 14.2. UN proper shipping name:
 14.3.3.2.	DangerReleasingSubstanceIcao	Phrase	0:n  	
  
 Der Knoten 14.3.1. AdrRidAdn mit den Feldern 14.3.1.1. ProperShippingNameEnglishAdrRidAdn (Proper shipping name ADR, RID and ADN, English: Designation in English of the dangerous goods according to land and inland waterways transport regulations.) und 14.3.1.2. ProperShippingNameNationalAdrRidAdn	(Proper shipping name ADR, RID and ADN, national: National designation of the dangerous goods according to the transport regulations.) ist bereits Bestandteil von EDASxChem.
+
+---
 
 In Section: 14.3. Transport hazard class(es):  
 14.4.2.	Imdg		0:1  
@@ -145,11 +149,15 @@ In Section: 14.3. Transport hazard class(es):
 
 Der Knoten 14.4.1. AdrRidAdn mit den Feldern 14.4.1.1. ClassAdrRidAdn, 14.4.1.2. ClassCodeAdrRidAdn und 14.4.1.3. SubsidiaryRiskAdrRidAdn ist bereits Bestandteil von EDASxChem.
 
+---
+
 In Section: 14.4. Packing group:  
 14.5.2.	PackingGroupImdg	PackingGroupEnum	0:1  
 14.5.3.	PackingGroupIcaoIata	PackingGroupEnum	0:1  
 
 Das Feld 14.5.1.	PackingGroupAdrRidAdn (PackingGroupEnum) ist bereits Bestandteil von EDASxChem und EDASxBau.
+
+---
 
 In Section: 14.7.  Transport in bulk according to Annex II of MARPOL 73/78 and the IBC Code:  
 14.9.3.2.	**AdrTunnelRestrictionCode**	Phrase	0:n
