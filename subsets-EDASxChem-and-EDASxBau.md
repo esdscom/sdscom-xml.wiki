@@ -39,7 +39,7 @@ Die Übergangsfrist für die alte Einstufung und Kennzeichnung nach der Richtlin
 
 ---
 
-## Folgende Felder werden auf jeden Fall neu in EDASxBau aufgenommen:##
+## Folgende Felder sind neu in EDASxBau 4.2.0 aufgenommen worden:##
 
 2.2.1.6 **ClpSpecialSupplementalLabelInfoMixtures**
 
@@ -49,17 +49,34 @@ Das Feld für die EUH-Sätze ist bereits Teil von EDASxChem und wird auch in EDA
 
 ---
 
-## Die folgende Felder wurde zur Aufnahme in EDASxChem vorgeschlagen:
+## Folgende Felder sind neu in EDASxChem 4.2.0 aufgenommen worden:##
+
 
 3.2.1.4.2.	**IsHazardousComponent**	xs:boolean	0:1  
 There is a need for an element to state if a component shall be displayed in section 3, but users have different policies on this – some want to display hazardous as well as non-hazardous components. The default value of this element should be “true”.  
 
-Aufnahme in EDASxChem beabsichtigt (https://github.com/esdscom/sdscom-xml/issues/34).  
+Neu in EDASxChem 4.2.0 (https://github.com/esdscom/sdscom-xml/issues/34).  
 Unterhalb des Knoten 3.2.1.4 ComponentInformation sind bereits die Felder 3.2.1.4.1. OnLabel, 3.2.1.4.3. IsOccupationalExposureLimit, 3.2.1.4.4.	IsBiologicalLimitValues, 3.2.1.4.5. IsImpurity, 3.2.1.4.6.	IsStabilizer, 
 3.2.1.4.8.	IsToxicologicalValues und 3.2.1.4.9.	IsEcoToxicologicalValues
 Teil von EDASxChem.
 
 ---
+
+In Section: 9.1.  Information on basic physical and chemical properties  
+9.1.2.	**StateUnderStandardConditions**	Phrase	0:n
+
+Neu in EDASxChem 4.2.0 (https://github.com/esdscom/sdscom-xml/issues/35).   
+
+---
+
+In Section: 14.7.  Transport in bulk according to Annex II of MARPOL 73/78 and the IBC Code:  
+14.9.3.2.	**AdrTunnelRestrictionCode**	Phrase	0:n
+
+Das Feld AdrTunnelRestrictionCode wurde von verschiedenen Beteiligten gewünscht (https://github.com/esdscom/sdscom-xml/issues/36) und ist neu in EDASxChem 4.2.0. 
+
+---
+
+## Die folgende Felder wurde zur Aufnahme in EDASxChem vorgeschlagen:
 
 3.2.1.9.10.2.3.	Skin	Phrase
 
@@ -100,13 +117,6 @@ In Section: 8.2.  Exposure controls:
 
 In Section: 8.2.  Exposure controls:  
 8.5.4.6.	AdditionalSkinProtectionMeasures	Phrase	0:n
-
----
-
-In Section: 9.1.  Information on basic physical and chemical properties  
-9.1.2.	**StateUnderStandardConditions**	Phrase	0:n
-
-Aufnahme in EDASxChem beabsichtigt (https://github.com/esdscom/sdscom-xml/issues/35).   
 
 ---
 
@@ -159,9 +169,3 @@ Das Feld 14.5.1.	PackingGroupAdrRidAdn (PackingGroupEnum) ist bereits Bestandtei
 
 ---
 
-In Section: 14.7.  Transport in bulk according to Annex II of MARPOL 73/78 and the IBC Code:  
-14.9.3.2.	**AdrTunnelRestrictionCode**	Phrase	0:n
-
-Das Feld AdrTunnelRestrictionCode wurde von verschiedenen Beteiligten gewünscht (https://github.com/esdscom/sdscom-xml/issues/36). 
-
----
