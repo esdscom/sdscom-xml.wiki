@@ -10,7 +10,7 @@ The SDScom version number has three or four numerical parts, separated by a dot 
 * _second and third number_ (e.g. .2.0): Version number of the corresponding EuPhraC / ESCom version. Since the release schedule is synchronized, these numbers correspond to the EuPhraC version released at the same time: Version 4.2.0 matches EuPhraC version 2.0.
 * _fourth number_ (if present): maintenance releases between two planned releases of SDScom, e.g. to ditribute urgent bug fixes or match a project schedule.
 
-For example, the next version after 4.2.0 will usually be 4.2.1. If EuPhraC decides to call its next version 3.0, the version would be 4.3.0. If a maintenance release would be necessary before that, it would be 4.2.0.1. (This was discussed alsi in issue #39)
+For example, the next version after 4.2.0 will usually be 4.2.1. If EuPhraC decides to call its next version 3.0, the version would be 4.3.0. If a maintenance release would be necessary before that, it would be 4.2.0.1. (This was discussed also in [issue #39](https://github.com/esdscom/sdscom-xml/issues/39))
 
 # Development goals of Version 5
 
