@@ -1,6 +1,10 @@
 Welcome to the SDScom XML wiki!
 
-This is currently a collection of items that have no proper place in the schema files themselves or on the [eSDScom web site](http://esdscom.eu). Most pages are not linked - see list on the right!
+This is currently a collection of items that have no proper place in the schema files themselves or on the [eSDScom web site](http://esdscom.eu). Subpages are not linked - see list on the right!
+
+# Posting issues
+
+Everybody is invited to benefit from and participate in SDScom. Really everybody, no matter if you have a chemical, technical of other background - just post your issue. While this is part of SDScom being "open", the project steering groups encourages you to **talk to some specialists before posting** in case you feel something is wrong or missing but are not sure why. These project pages and issues are maintained by active contributors in their spare time and cannot be used to replace REACH or CLP training. If they reject a request, they do not mean to be impolite but may not find enough time to explain scientific or regulatory reasons in full detail in every case.
 
 # Development goals of Version 5
 
