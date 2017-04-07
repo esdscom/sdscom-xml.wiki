@@ -8,5 +8,9 @@ Everybody is invited to benefit from and participate in SDScom. Really everybody
 
 # Development goals of Version 5
 
-* Product-based approach (not document-based as V4) to support data exchange between different IT systems better. IT systems such as SAP usually maintain a product with links to n SDS flavours.
-* DISCUSS: Support of mixtures in mixtures. This concept is used in the upcoming CLP article 45 notification format of EChA, and any data exchange must be able to transport the necessary info.
+All current releases of SDScom belong to version 4 and follow the paradigm that one set of data (within the tag "Datasheet") represents one Safety Data Sheet. Version 5 has no deadline yet, and even delevopment has not yet started, but it is foreseen to change this paradigm:
+
+* It should use a product-based approach (not document-based as V4) to support data exchange between different IT systems better. IT systems such as SAP usually maintain a product with links to n SDS flavours,or in other words, all info that is the same for all national versions of an SDS is represented only once.
+* DISCUSS: It may support mixtures in mixtures. This concept is used in harmonised CLP article 45 notification format of EChA, and any data exchange must be able to transport the necessary info.
+
+More changes may be defined before development starts.
