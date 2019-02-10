@@ -18,8 +18,12 @@ SDScom wants to cover other applications as far as the data can be sensibly writ
 
 * It covers **listing information** for all known chemical inventories. So, even if you send just one safety data sheet, you can include what your customer needs to know for further exporting the product to other markets.
 
-* For the EU, it covers parts of the CLP notification according Article 45. It holds most info necessary for nitification and represents it in a fashion compatible with the PCN format, but does not include a full or first stage composition (which is a business secret). So, if you mix your own products, or trade products under your own name, you have all ingredient information in place. Just add your composition, create a UFI, and notify.
+* For the EU, it covers parts of the **CLP notification according Article 45**. It holds most info necessary for nitification and represents it in a fashion compatible with the PCN format, but does not include a full or first stage composition (which is a business secret). So, if you mix your own products, or trade products under your own name, you have all ingredient information in place. Just add your composition, create a UFI, and notify.
+
+The release manager for this version is Qualisys GmbH, www.qualisys.eu .
 
 ## Scope of Version 4
 
 Version 4 covers EU safety data sheets and follows the paradigm that one set of data (within the tag "Datasheet") represents one Safety Data Sheet. The development of this version has ended and is superseded with version 5. Version 4.4.0 is a long-term support version and we be maintained until at least end of 2021. This means that it will be adjusted to any regulatory changes that surface during the maintenance period, but there will be no extensions in scope (which in most cases means: no "new fields").
+
+The release manager for this version is eska GmbH, www.eska.eu .
