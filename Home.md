@@ -12,13 +12,17 @@ The main SDScom file is called SDSComXML.xsd. It uses SDSComXMLCT.xsd for comple
 
 ## Implementation 101
 
-The root element of any SDScom file is <DatasheetFeed>, defined at the very bottom of SDSComXML.xsd. It contains administrative information on the file in <InformationFromExportingSystem> and then a sequence of <Datasheet> - the name has historical reasons and should rather be "Product" today, because every instance can cover multiple (regional) SDSs for the same product.
+The root element of any SDScom file is `\<DatasheetFeed\>`, defined at the very bottom of SDSComXML.xsd. It contains administrative information on the file in `\<InformationFromExportingSystem\>` and then a sequence of `\<Datasheet\>` - the name has historical reasons and should rather be "Product" today, because every instance can cover multiple (regional) SDSs for the same product.
+
+The next level of nodes represents the sixteen sections of an SDS (plus for the EU, the annexes). If you understand safety data sheets, you will easily find content in SDScom. These sections are defined as separate types in SDScom.xsd. The idea of SDScom is that you can print a full safety data sheet from any complete SDScom file just with a stylesheet (CSS) for proper formatting, thus some information is redundant and may be omitted during import, such as the list of H phrases in section 16 which is compiled from the phrases used in sections 2 and 3.
+
+The main deviation from SDScom's paradigm to use the printable SDS as a template for the XML structure are components. In various parts of and SDS, information on ingredients is used. To facilitate a proper assignment of all such info to the prropriate chemical substance, all of this info is bundled in the type `Component`.
 
 ### Use of phrases
 
 Development of SDScom is coordinated with EuPhraC phrases, but SDScom can be used with any phrase catalogue, or with multiple, or even without any. In any case you should provide the full text of any phrases used so that the XML file can be consumed by systems that use other phrase catalogues. Often, SDScom files are prepared using a standard phrase catalogue such as EuPhrac (or whatever your software vendor provides) plus an individual phrase catalogue to cover non-standard content. 
 
-Instances of DatasheetFeed/Datasheet/InformationFromExportingSystem/PhraseCatalogue specify the catalogue used for the file. It contains an attribute PhraseCatalogueId which is used in every field instance of the type Phrase to specify which of the listed phrase catalogues is used. The string fields in PhraseCatalogue are not standardized, i.e. there is no officially maintained reference list of phrase catalogues. Just be clear and precise when exporting, so that human readers can pick their importing catalogue sensibly.
+Instances of `DatasheetFeed/Datasheet/InformationFromExportingSystem/PhraseCatalogue` specify the catalogue used for the file. It contains an attribute `\<PhraseCatalogueId\>` which is used in every field instance of the type `Phrase` to specify which of the listed phrase catalogues is used. The string fields in `\<PhraseCatalogue\>` are not standardized, i.e. there is no officially maintained reference list of phrase catalogues. Just be clear and precise when exporting, so that human readers can pick their importing catalogue sensibly.
 
 Importing systems often have tools to match phrases from other systems to their own phrase catalogue. A match once defined is stored for future data imports, so that imports will require only few manual interventions after a short training period. If you can't find a match, the software will import the phrase text into your own user phrase catalogue to facilitate translations and future access.
 
