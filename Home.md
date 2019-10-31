@@ -12,11 +12,17 @@ The main SDScom file is called SDSComXML.xsd. It uses SDSComXMLCT.xsd for comple
 
 ## Implementation 101
 
-The root element of any SDScom file is `\<DatasheetFeed\>`, defined at the very bottom of SDSComXML.xsd. It contains administrative information on the file in `\<InformationFromExportingSystem\>` and then a sequence of `\<Datasheet\>` - the name has historical reasons and should rather be "Product" today, because every instance can cover multiple (regional) SDSs for the same product.
+The root element of any SDScom file is `<DatasheetFeed>`, defined at the very bottom of SDSComXML.xsd. It contains administrative information on the file in `<InformationFromExportingSystem>` and then a sequence of `<Datasheet>` - the name has historical reasons and should rather be "Product" today, because every instance can cover multiple (regional) SDSs for the same product.
 
 The next level of nodes represents the sixteen sections of an SDS (plus for the EU, the annexes). If you understand safety data sheets, you will easily find content in SDScom. These sections are defined as separate types in SDScom.xsd. The idea of SDScom is that you can print a full safety data sheet from any complete SDScom file just with a stylesheet (CSS) for proper formatting, thus some information is redundant and may be omitted during import, such as the list of H phrases in section 16 which is compiled from the phrases used in sections 2 and 3.
 
 The main deviation from SDScom's paradigm to use the printable SDS as a template for the XML structure are components. In various parts of and SDS, information on ingredients is used. To facilitate a proper assignment of all such info to the prropriate chemical substance, all of this info is bundled in the type `Component`.
+
+### Design principles
+
+SDScom tries to enforce valid data as good as possible, while being as simple as instructive for implementation as it could be. Thus, certain rules have shown to be helpful:
+* Most fields are optional. Users and IT systems are encouraged to fill the format only partially - some electronic data is far better than no electronic data.
+* Enumerations are widely used as they are easy to understand. But they are to be avoided where values are very volatile, such as German GISCODEs.
 
 ### Use of phrases
 
@@ -25,6 +31,8 @@ Development of SDScom is coordinated with EuPhraC phrases, but SDScom can be use
 Instances of `DatasheetFeed/Datasheet/InformationFromExportingSystem/PhraseCatalogue` specify the catalogue used for the file. It contains an attribute `\<PhraseCatalogueId\>` which is used in every field instance of the type `Phrase` to specify which of the listed phrase catalogues is used. The string fields in `\<PhraseCatalogue\>` are not standardized, i.e. there is no officially maintained reference list of phrase catalogues. Just be clear and precise when exporting, so that human readers can pick their importing catalogue sensibly.
 
 Importing systems often have tools to match phrases from other systems to their own phrase catalogue. A match once defined is stored for future data imports, so that imports will require only few manual interventions after a short training period. If you can't find a match, the software will import the phrase text into your own user phrase catalogue to facilitate translations and future access.
+
+The SDScom implementation of phrase is very powerful and meant to be the superset of all phrase features in the market - it allows for various parameters in arbitrary places. Most IT systems will not support all of its features, but every feature is supported by at least one system. Because lost information can't be recovered, use phrases upon exporting with as much features as your system allows (and post an issue, if your system allows more). On importing, adapt to your system features, for example create compile user phrases from SDScom phrases and their parameters if your system can't use parameters.
 
 ### Annotations
 
