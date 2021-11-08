@@ -19,3 +19,10 @@ All types not mentioned below have been transferred from ESCom to eSDScom, excep
 * ! ESCOMXML:EffectivenessValueWithQualifier uses QualifierEnum which means that the qualifier is now lowercase and allows for "ca"
 * ESCOMXML:UseDescriptorCode was replaced by SDScom:ProductCategoryCodeEnum or SDScom:ArticleCategoryCodeEnum depending on the context.
 * [to be continued]
+
+# Resulting changes from eSDScom 5.3 to 5.4
+
+ESCom was more consistent in naming numerical values than SDScom, thus 
+* SDScom:ExactValue became SDScom:NumericValueWithQualifier 
+* SDScom:ExactUnitValue became SDScom:NumericValueWithUnitAndQualifier
+and NumericValue and NumericValueWithUnit (both without Qualifier) were introduced. SDScom values now would need reassessment if qualifiers or ranges really make sense, for example for pressure and temperature data in physical properties.
