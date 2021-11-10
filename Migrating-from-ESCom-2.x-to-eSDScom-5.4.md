@@ -2,9 +2,16 @@ This page describes the mapping from the ESCom 2 schema to the eSDScom 5.4 schem
 
 # Structure
 
-* While ESCOMXML/Substance is migrated into eSDScom, the administrative information in the tags before Substance is a subset of the information present in eSDScom, hence that structure is used.
-* For the EU, the SDScom:Substance type has been enhanced to SDScom:SubstanceEU with exposure scenario information from ESCom/Substance.
-* This is the mapping of ESCOM:Substance elements: [to be continued]
+* The ESCom exposure scenario format consists of administrative information, information which belongs to the SDS main body, and substance/exposure related information in ESCOMXML/Substance. While ESCOMXML/Substance is migrated into eSDScom, the other parts are a subset of the information present in eSDScom, hence not transferred.
+* For the EU, the new SDScom:SubstanceEU type extends SDScom:Substance with LeadPrioritySubstance and ExposureScenario from ESCom.
+* To improve readability, some careful refactoring of types took place. The only incompatible part however is that fields in Contributing Scenarios has changed to allow for inheritence of the new types
+  * ContributingScenario
+    * ContributingScenarioEnvironment
+      * ContributingScenarioEnvironmentForWorkerUse
+      * ContributingScenarioEnvironmentForConsumerUse
+    * ContributingScenarioHH
+      * ContributingScenarioWorker
+      * ContributingScenarioConsumer
 
 # Data Types
 
