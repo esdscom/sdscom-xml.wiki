@@ -15,10 +15,13 @@ This page describes the mapping from the ESCom 2 schema to the eSDScom 5.4 schem
 
 # Data Types
 
-All types not mentioned below have been transferred from ESCom to eSDScom, except as listed below. Incompatible changes are marked with an exclamation sign (!).
+All types not mentioned below have been transferred from ESCom to eSDScom, except as listed below. 
+
 * ESCOMXML:String255 was replaced by eSDScom:string256
 * ESCOMXML:OrderNumber allowed for negative numbers without an obvious reason, thus was replaced by eSDScom:int20
 * ESCOMXML:UseDescriptorCode was replaced by eSDScom:ProductCategoryCodeEnum or eSDScom:ArticleCategoryCodeEnum depending on the context, wchich means that their content is now limited to useful values.
+
+Changes that require additional attention due to partial inchompatibilities are marked with an exclamation sign (!) below.
 
 ## Numerical Values
 
