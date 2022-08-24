@@ -2,9 +2,9 @@ This page describes the mapping from the ESCom 2 schema to the eSDScom 5.4 schem
 
 # Structure
 
-* The ESCom exposure scenario format consists of administrative information, information which belongs to the SDS main body, and substance/exposure related information in ESCOMXML/Substance. While ESCOMXML/Substance is migrated into eSDScom, the other parts are a subset of the information present in eSDScom, hence not transferred.
+* The ESCom exposure scenario format consists of administrative information, information which belongs to the SDS main body, and substance/exposure related information in ESCOMXML/Substance. While ESCOMXML/Substance is migrated into eSDScom, the other parts are a subset of the information present in eSDScom, hence not transferred directly.
 * For the EU, the new SDScom:SubstanceEU type extends SDScom:Substance with LeadPrioritySubstance and ExposureScenario from ESCom.
-* To improve readability, some careful refactoring of types took place. The only incompatible part however is that fields in Contributing Scenarios has changed to allow for inheritence of the new types
+* To improve readability, some careful refactoring of types took place. The only incompatible part however is that fields in Contributing Scenarios have changed to allow for inheritence of the new types
   * ContributingScenario
     * ContributingScenarioEnvironment
       * ContributingScenarioEnvironmentForWorkerUse
@@ -17,7 +17,7 @@ This page describes the mapping from the ESCom 2 schema to the eSDScom 5.4 schem
 
 All types not mentioned below have been transferred from ESCom to eSDScom, except as listed below. Incompatible changes are marked with an exclamation sign (!).
 * ESCOMXML:String255 was replaced by eSDScom:string256
-* ESCOMXML:OrderNumber allowed for negativ numbers without an obvious reason, thus was replaced by eSDScom:int20
+* ESCOMXML:OrderNumber allowed for negative numbers without an obvious reason, thus was replaced by eSDScom:int20
 * ESCOMXML:UseDescriptorCode was replaced by eSDScom:ProductCategoryCodeEnum or eSDScom:ArticleCategoryCodeEnum depending on the context, wchich means that their content is now limited to useful values.
 
 ## Numerical Values
@@ -48,4 +48,5 @@ ESCom was more consistent in naming numerical values than SDScom, thus
 * SDScom:UnitValue became eSDScom:NumericRangeWithUnitAndQualifier
 * SDScom:ExactValue became eSDScom:NumericValueWithQualifier 
 * SDScom:ExactUnitValue became eSDScom:NumericValueWithUnitAndQualifier
-and NumericValue and NumericValueWithUnit (both without Qualifier) were introduced. SDScom values now would need reassessment if qualifiers or ranges really make sense, for example for pressure and temperature data in physical properties.
+
+and NumericValue and NumericValueWithUnit (both without Qualifier) were introduced.
